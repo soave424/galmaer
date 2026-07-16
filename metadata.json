@@ -1,0 +1,6 @@
+{
+  "name": "갈매러",
+  "description": "갈수록 매력있는 취미 생활을 발견하고, 미션을 수행하여 취미왕에 도전해보세요!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
